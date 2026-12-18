@@ -75,17 +75,38 @@ Screenshots of all major screens:
 
 Application Browser:
 
-<img width="322" height="725" alt="image" src="https://github.com/user-attachments/assets/c159843f-b87a-48b2-bf15-669bfae2f7d8" />
+<img width="374" height="836" alt="image" src="https://github.com/user-attachments/assets/f25f7965-155f-4ec0-b49c-f8138ca82651" />
+
 
 
 APK File Structure and Extract Option:
 
-<img width="325" height="727" alt="image" src="https://github.com/user-attachments/assets/df88c677-883c-4702-967b-25c6c21ce28d" />
+<img width="363" height="831" alt="image" src="https://github.com/user-attachments/assets/64b8d36e-da7d-4e68-9677-2f41b751224e" />
+
 
 
 Analysis History:
 
-<img width="326" height="728" alt="image" src="https://github.com/user-attachments/assets/a0b6601c-8ca2-4a38-bb1e-8639a6fd8e8d" />
+<img width="374" height="848" alt="image" src="https://github.com/user-attachments/assets/011dadba-eb81-480f-9621-f30b24ef445d" />
+
+
+
+DEX Explorer:
+
+<img width="371" height="846" alt="image" src="https://github.com/user-attachments/assets/996369e1-528d-444a-962f-25c614444926" />
+
+
+
+Capabilities and Runtime:
+
+<img width="369" height="844" alt="image" src="https://github.com/user-attachments/assets/01fb844a-0e73-443e-b61d-b4db6a9ec5c3" />
+
+
+
+Code Analysis Example:
+
+<img width="372" height="856" alt="image" src="https://github.com/user-attachments/assets/d5df977c-6f6d-4fa6-8d9a-d4950c570c61" />
+
 
 
 Installation/run instructions:
