@@ -118,9 +118,9 @@ Requirements
 
 Steps
 1. Clone the GitHub repository:
-- git clone https://github.com/chandlerngo-tech/APKInspectorApp.git
+- git clone https://github.com/chandlerngo-tech/APKInspectorApp1.git
 2. Open Android Studio.
-3. Select Open and choose the cloned APKInspectorApp folder.
+3. Select Open and choose the cloned APKInspectorApp1 folder.
 4. Allow Gradle to synchronize and install any missing Android SDK dependencies.
 5. Start an Android emulator or connect a physical Android device with USB debugging enabled.
 6. Click Run in Android Studio.
